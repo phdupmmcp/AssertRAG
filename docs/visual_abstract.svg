@@ -1,0 +1,443 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 4054" width="1600" height="4054" font-family="Helvetica Neue, Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', sans-serif" role="img" aria-label="AssertRAG overview: the problem, the index of facts, the bounded planner, seeding with one propagation, and the result">
+<defs><marker id="ah5f5f5f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5f5f5f"/></marker><marker id="ah257de0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#257de0"/></marker><marker id="ah00b894" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00b894"/></marker><marker id="ahf47230" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f47230"/></marker></defs>
+<rect x="0" y="0" width="1600" height="4054" fill="#ffffff"/>
+<rect x="0" y="0" width="1600" height="256" fill="#0e2238"/>
+<text x="64.0" y="122.0" font-size="96" fill="#ffffff" font-weight="700" text-anchor="start" >AssertRAG</text>
+<text x="68.0" y="176.0" font-size="36" fill="#cfe0f5" font-weight="400" text-anchor="start" >Seeding the bridge for full-chain multi-hop retrieval</text>
+<text x="68.0" y="222.0" font-size="25" fill="#9fb6d3" font-weight="400" text-anchor="start" >A graph of reified assertions and a bounded planner for gold passages that are dissimilar to the question.</text>
+<path d="M1210 150 Q1365.0 -10 1520 150" fill="none" stroke="#257de0" stroke-width="7" stroke-linecap="round"/>
+<line x1="1170" y1="150" x2="1560" y2="150" stroke="#3b5576" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1210" cy="150" r="20" fill="#f47230" stroke="#f47230" stroke-width="0"/>
+<circle cx="1520" cy="150" r="20" fill="#257de0" stroke="#257de0" stroke-width="0"/>
+<circle cx="1365.0" cy="70" r="15" fill="#ffffff"/>
+<circle cx="90" cy="330" r="26" fill="#0e2238"/>
+<text x="90.0" y="341.0" font-size="30" fill="#ffffff" font-weight="700" text-anchor="middle" >1</text>
+<text x="136.0" y="344.0" font-size="40" fill="#191919" font-weight="700" text-anchor="start" >Problem: a gold passage dissimilar to the question</text>
+<rect x="64.0" y="392.0" width="700.0" height="252.0" rx="20" fill="#f4f4f2" stroke="none" stroke-width="2"/>
+<text x="96.0" y="436.0" font-size="16" fill="#5f5f5f" font-weight="700" text-anchor="start" letter-spacing="1.4">TWO-HOP QUESTION · HOTPOTQA, DEVELOPMENT PROBE</text>
+<text x="96.0" y="484.0" font-size="30" fill="#191919" font-weight="400" text-anchor="start" >What position did the former American first</text>
+<text x="96.0" y="526.0" font-size="30" fill="#191919" font-weight="400" text-anchor="start" >lady who employed <tspan font-weight="700">Ann M. O’Leary</tspan> during</text>
+<text x="96.0" y="568.0" font-size="30" fill="#191919" font-weight="400" text-anchor="start" >her husband’s presidency hold in the Obama</text>
+<text x="96.0" y="610.0" font-size="30" fill="#191919" font-weight="400" text-anchor="start" >administration?</text>
+<polygon points="80.0,697.0 83.2,705.6 92.4,706.0 85.2,711.7 87.6,720.5 80.0,715.5 72.4,720.5 74.8,711.7 67.6,706.0 76.8,705.6" fill="#191919"/>
+<circle cx="134" cy="710" r="30" fill="#ffffff" stroke="#f47230" stroke-width="4"/>
+<g transform="translate(121.0,693.0) scale(1.2)" fill="#ffffff" stroke="#f47230" stroke-width="1.83" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.42"/></g>
+<text x="180.0" y="706.0" font-size="26" fill="#191919" font-weight="700" text-anchor="start" >Ann O’Leary</text>
+<text x="180.0" y="736.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start" >named in the question · dense rank 1</text>
+<polygon points="80.0,801.0 83.2,809.6 92.4,810.0 85.2,815.7 87.6,824.5 80.0,819.5 72.4,824.5 74.8,815.7 67.6,810.0 76.8,809.6" fill="#191919"/>
+<circle cx="134" cy="814" r="30" fill="#ffffff" stroke="#5f5f5f" stroke-width="4" stroke-dasharray="9 6"/>
+<g transform="translate(121.0,797.0) scale(1.2)" fill="#ffffff" stroke="#5f5f5f" stroke-width="1.83" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.42"/></g>
+<text x="180.0" y="810.0" font-size="26" fill="#191919" font-weight="700" text-anchor="start" >United States Senate career of Hillary Clinton</text>
+<text x="180.0" y="840.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="start" >not named in the question · dense rank 9</text>
+<line x1="134.0" y1="744.0" x2="134.0" y2="776.0" stroke="#5f5f5f" stroke-width="3" stroke-linecap="round" marker-end="url(#ah5f5f5f)"/>
+<polygon points="80.0,883.0 82.2,888.9 88.6,889.2 83.6,893.2 85.3,899.3 80.0,895.8 74.7,899.3 76.4,893.2 71.4,889.2 77.8,888.9" fill="#191919"/>
+<text x="100.0" y="899.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="start" >gold passage.  FC@<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">k</tspan> = 1 iff every gold passage is in the top <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">k</tspan>.</text>
+<text x="836.0" y="418.0" font-size="16" fill="#5f5f5f" font-weight="700" text-anchor="start" letter-spacing="1.4">DENSE RETRIEVAL: PASSAGES BY COSINE TO THE QUESTION</text>
+<text x="1536.0" y="418.0" font-size="16" fill="#5f5f5f" font-weight="700" text-anchor="end" letter-spacing="1.4">TOP 5</text>
+<rect x="836.0" y="434.0" width="700.0" height="280.0" rx="16" fill="#fdeee6" stroke="none" stroke-width="2"/>
+<text x="872.0" y="478.0" font-size="23" fill="#191919" font-weight="700" text-anchor="middle" >1</text>
+<polygon points="912.0,459.0 914.7,466.3 922.5,466.6 916.4,471.4 918.5,478.9 912.0,474.6 905.5,478.9 907.6,471.4 901.5,466.6 909.3,466.3" fill="#191919"/>
+<g transform="translate(936.0,454.0) scale(1.12)" fill="#ffffff" stroke="#f47230" stroke-width="1.96" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.52"/></g>
+<text x="976.0" y="478.0" font-size="23" fill="#191919" font-weight="700" text-anchor="start" >Ann O’Leary</text>
+<text x="872.0" y="530.0" font-size="23" fill="#191919" font-weight="700" text-anchor="middle" >2</text>
+<g transform="translate(936.0,506.0) scale(1.12)" fill="none" stroke="#a8a8a8" stroke-width="1.96" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.52"/></g>
+<text x="976.0" y="530.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start" >List of First Ladies of the United States</text>
+<text x="872.0" y="582.0" font-size="23" fill="#191919" font-weight="700" text-anchor="middle" >3</text>
+<g transform="translate(936.0,558.0) scale(1.12)" fill="none" stroke="#a8a8a8" stroke-width="1.96" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.52"/></g>
+<text x="976.0" y="582.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start" >Thomas E. Donilon</text>
+<text x="872.0" y="634.0" font-size="23" fill="#191919" font-weight="700" text-anchor="middle" >4</text>
+<g transform="translate(936.0,610.0) scale(1.12)" fill="none" stroke="#a8a8a8" stroke-width="1.96" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.52"/></g>
+<text x="976.0" y="634.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start" >Michelle Paige Paterson</text>
+<text x="872.0" y="686.0" font-size="23" fill="#191919" font-weight="700" text-anchor="middle" >5</text>
+<g transform="translate(936.0,662.0) scale(1.12)" fill="none" stroke="#a8a8a8" stroke-width="1.96" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.52"/></g>
+<text x="976.0" y="686.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start" >Jean Guy</text>
+<circle cx="872" cy="730" r="3.2" fill="#5f5f5f"/>
+<circle cx="872" cy="743" r="3.2" fill="#5f5f5f"/>
+<circle cx="872" cy="756" r="3.2" fill="#5f5f5f"/>
+<rect x="836.0" y="772.0" width="700.0" height="66.0" rx="16" fill="#ffffff" stroke="#5f5f5f" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="872.0" y="813.0" font-size="23" fill="#191919" font-weight="700" text-anchor="middle" >9</text>
+<polygon points="912.0,794.0 914.7,801.3 922.5,801.6 916.4,806.4 918.5,813.9 912.0,809.6 905.5,813.9 907.6,806.4 901.5,801.6 909.3,801.3" fill="#191919"/>
+<g transform="translate(936.0,789.0) scale(1.12)" fill="#ffffff" stroke="#5f5f5f" stroke-width="1.96" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.52"/></g>
+<text x="976.0" y="813.0" font-size="23" fill="#191919" font-weight="700" text-anchor="start" >U.S. Senate career of Hillary Clinton</text>
+<text x="836.0" y="884.0" font-size="25" fill="#191919" font-weight="700" text-anchor="start" >Dense rank of the hardest gold passage: <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">ρ</tspan><tspan dy="7" font-size="68%">max</tspan><tspan dy="-7">​</tspan> = 9.</text>
+<text x="836.0" y="918.0" font-size="25" fill="#191919" font-weight="700" text-anchor="start" >The chain is incomplete at five passages: FC@5 = 0.</text>
+<line x1="64" y1="962" x2="1536" y2="962" stroke="#d9d9d9" stroke-width="2"/>
+<circle cx="90" cy="1014" r="26" fill="#0e2238"/>
+<text x="90.0" y="1025.0" font-size="30" fill="#ffffff" font-weight="700" text-anchor="middle" >2</text>
+<text x="136.0" y="1028.0" font-size="40" fill="#191919" font-weight="700" text-anchor="start" >Index: reified assertions over canonical entities</text>
+<text x="1536.0" y="1026.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="end" >once per corpus, without access to any question</text>
+<g transform="translate(198.0,1112.0) scale(2.4)" fill="#ffffff" stroke="#5f5f5f" stroke-width="0.92" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="0.71"/></g>
+<g transform="translate(218.0,1124.0) scale(2.4)" fill="#ffffff" stroke="#5f5f5f" stroke-width="0.92" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="0.71"/></g>
+<g transform="translate(238.0,1136.0) scale(2.4)" fill="#ffffff" stroke="#5f5f5f" stroke-width="0.92" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="0.71"/></g>
+<text x="248.0" y="1268.0" font-size="27" fill="#191919" font-weight="700" text-anchor="middle" >Passages</text>
+<text x="248.0" y="1302.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="middle" >corpus</text>
+<rect x="446.0" y="1086.0" width="340.0" height="290.0" rx="20" fill="#e8f1fc" stroke="none" stroke-width="2"/>
+<rect x="475.8" y="1071.0" width="280.4" height="30.0" rx="15" fill="#257de0" stroke="none" stroke-width="2"/>
+<text x="616.0" y="1092.0" font-size="15.5" fill="#ffffff" font-weight="700" text-anchor="middle" letter-spacing="1">LLM · 1 CALL PER PASSAGE</text>
+<g transform="translate(512.0,1134.0) scale(2.0)" fill="#ffffff" stroke="#5f5f5f" stroke-width="1.10" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="0.85"/></g>
+<line x1="568.0" y1="1164.0" x2="608.0" y2="1164.0" stroke="#5f5f5f" stroke-width="3" stroke-linecap="round" marker-end="url(#ah5f5f5f)"/>
+<rect x="624.0" y="1134.0" width="96.0" height="16.0" rx="6" fill="#257de0" stroke="none" stroke-width="2"/>
+<rect x="624.0" y="1158.0" width="96.0" height="16.0" rx="6" fill="#257de0" stroke="none" stroke-width="2"/>
+<rect x="624.0" y="1182.0" width="96.0" height="16.0" rx="6" fill="#257de0" stroke="none" stroke-width="2"/>
+<text x="616.0" y="1268.0" font-size="27" fill="#191919" font-weight="700" text-anchor="middle" >Assertion extraction</text>
+<text x="616.0" y="1302.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">a</tspan> = (<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">s, r, o, Q, τ</tspan>):</text>
+<text x="616.0" y="1329.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="middle" >a fact as a node, with its</text>
+<text x="616.0" y="1356.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="middle" >sentence <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">τ</tspan> and source passage</text>
+<line x1="918" y1="1134" x2="1028" y2="1164" stroke="#d9d9d9" stroke-width="3"/>
+<circle cx="918" cy="1134" r="13" fill="#ffffff" stroke="#5f5f5f" stroke-width="3"/>
+<line x1="944" y1="1178" x2="1028" y2="1164" stroke="#d9d9d9" stroke-width="3"/>
+<circle cx="944" cy="1178" r="13" fill="#ffffff" stroke="#5f5f5f" stroke-width="3"/>
+<line x1="900" y1="1194" x2="1028" y2="1164" stroke="#d9d9d9" stroke-width="3"/>
+<circle cx="900" cy="1194" r="13" fill="#ffffff" stroke="#5f5f5f" stroke-width="3"/>
+<circle cx="1038" cy="1164" r="27" fill="#ffffff" stroke="#257de0" stroke-width="5"/>
+<text x="984.0" y="1268.0" font-size="27" fill="#191919" font-weight="700" text-anchor="middle" >Canonical entity memory</text>
+<text x="984.0" y="1302.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="middle" >identity resolved before the graph</text>
+<text x="984.0" y="1329.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="middle" >is built; no synonymy edges</text>
+<line x1="1268.0" y1="1106.0" x2="1308.0" y2="1164.0" stroke="#257de0" stroke-width="3" stroke-linecap="round"/>
+<line x1="1352.0" y1="1106.0" x2="1308.0" y2="1164.0" stroke="#257de0" stroke-width="3" stroke-linecap="round"/>
+<line x1="1352.0" y1="1106.0" x2="1396.0" y2="1164.0" stroke="#257de0" stroke-width="3" stroke-linecap="round"/>
+<line x1="1436.0" y1="1106.0" x2="1396.0" y2="1164.0" stroke="#257de0" stroke-width="3" stroke-linecap="round"/>
+<line x1="1308.0" y1="1164.0" x2="1308.0" y2="1208.0" stroke="#257de0" stroke-width="3" stroke-linecap="round"/>
+<line x1="1396.0" y1="1164.0" x2="1396.0" y2="1208.0" stroke="#257de0" stroke-width="3" stroke-linecap="round"/>
+<path d="M1268.0 1106.0 Q1224.0 1163.0 1292.0 1220.0" fill="none" stroke="#00b894" stroke-width="3" stroke-linecap="round" opacity="1.0"/>
+<path d="M1436.0 1106.0 Q1480.0 1163.0 1412.0 1220.0" fill="none" stroke="#00b894" stroke-width="3" stroke-linecap="round" opacity="1.0"/>
+<circle cx="1268" cy="1106" r="13" fill="#ffffff" stroke="#257de0" stroke-width="4"/>
+<circle cx="1352" cy="1106" r="13" fill="#ffffff" stroke="#257de0" stroke-width="4"/>
+<circle cx="1436" cy="1106" r="13" fill="#ffffff" stroke="#257de0" stroke-width="4"/>
+<rect x="1294.0" y="1150.0" width="28.0" height="28.0" rx="6" fill="#257de0" stroke="none" stroke-width="2"/>
+<rect x="1382.0" y="1150.0" width="28.0" height="28.0" rx="6" fill="#257de0" stroke="none" stroke-width="2"/>
+<g transform="translate(1295.0,1206.0) scale(1.2)" fill="#ffffff" stroke="#5f5f5f" stroke-width="1.83" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.42"/></g>
+<g transform="translate(1383.0,1206.0) scale(1.2)" fill="#ffffff" stroke="#5f5f5f" stroke-width="1.83" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.42"/></g>
+<text x="1352.0" y="1294.0" font-size="27" fill="#191919" font-weight="700" text-anchor="middle" >Graph <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">G</tspan></text>
+<text x="1352.0" y="1328.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="middle" >entity → assertion → passage,</text>
+<text x="1352.0" y="1355.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="middle" >entity → passage: a DAG of depth 2</text>
+<path d="M422.0 1144.0 l20 20.0 l-20 20.0" fill="none" stroke="#a8a8a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M790.0 1144.0 l20 20.0 l-20 20.0" fill="none" stroke="#a8a8a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1158.0 1144.0 l20 20.0 l-20 20.0" fill="none" stroke="#a8a8a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="64" y1="1426" x2="1536" y2="1426" stroke="#d9d9d9" stroke-width="2"/>
+<circle cx="90" cy="1478" r="26" fill="#0e2238"/>
+<text x="90.0" y="1489.0" font-size="30" fill="#ffffff" font-weight="700" text-anchor="middle" >3</text>
+<text x="136.0" y="1492.0" font-size="40" fill="#191919" font-weight="700" text-anchor="start" >Query: a bounded planner over the graph</text>
+<text x="1536.0" y="1490.0" font-size="22" fill="#5f5f5f" font-weight="400" text-anchor="end" >≤ 16 LLM calls per question; mean 3.1–3.9</text>
+<rect x="64.0" y="1574.0" width="272.0" height="196.0" rx="18" fill="#ffffff" stroke="#5f5f5f" stroke-width="2"/>
+<text x="200.0" y="1634.0" font-size="28" fill="#191919" font-weight="700" text-anchor="middle" >Candidates <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">C</tspan>(<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">q</tspan>)</text>
+<text x="200.0" y="1676.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >Top-40 assertions by <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">σ</tspan><tspan dy="5" font-size="68%">a</tspan><tspan dy="-5">​</tspan>(<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">q</tspan>)</text>
+<text x="200.0" y="1703.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >∪ those of the entities</text>
+<text x="200.0" y="1730.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >linked from <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">q</tspan> (≤ 20)</text>
+<line x1="339.0" y1="1672.0" x2="360.0" y2="1672.0" stroke="#5f5f5f" stroke-width="3" stroke-linecap="round" marker-end="url(#ah5f5f5f)"/>
+<rect x="364.0" y="1574.0" width="272.0" height="196.0" rx="18" fill="#e8f1fc" stroke="none" stroke-width="2"/>
+<rect x="423.4" y="1559.0" width="153.2" height="30.0" rx="15" fill="#257de0" stroke="none" stroke-width="2"/>
+<text x="500.0" y="1580.0" font-size="15.5" fill="#ffffff" font-weight="700" text-anchor="middle" letter-spacing="1">LLM · 1 CALL</text>
+<text x="500.0" y="1634.0" font-size="28" fill="#191919" font-weight="700" text-anchor="middle" >Analyst</text>
+<text x="500.0" y="1676.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >writes the plan as typed</text>
+<text x="500.0" y="1703.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >slots; selects <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">S</tspan>(<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">q</tspan>) ⊆ <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">C</tspan>(<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">q</tspan>);</text>
+<text x="500.0" y="1730.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >open slots become queries</text>
+<line x1="639.0" y1="1672.0" x2="660.0" y2="1672.0" stroke="#5f5f5f" stroke-width="3" stroke-linecap="round" marker-end="url(#ah5f5f5f)"/>
+<rect x="664.0" y="1574.0" width="272.0" height="196.0" rx="18" fill="#ffffff" stroke="#5f5f5f" stroke-width="2"/>
+<text x="800.0" y="1634.0" font-size="28" fill="#191919" font-weight="700" text-anchor="middle" >Seed + propagate</text>
+<text x="800.0" y="1676.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >seeds <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">v</tspan> on entities and</text>
+<text x="800.0" y="1703.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >passages; <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">p</tspan>* by one</text>
+<text x="800.0" y="1730.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >personalized PageRank</text>
+<line x1="939.0" y1="1672.0" x2="960.0" y2="1672.0" stroke="#5f5f5f" stroke-width="3" stroke-linecap="round" marker-end="url(#ah5f5f5f)"/>
+<rect x="964.0" y="1574.0" width="272.0" height="196.0" rx="18" fill="#e8f1fc" stroke="none" stroke-width="2"/>
+<rect x="1002.2" y="1559.0" width="195.6" height="30.0" rx="15" fill="#257de0" stroke="none" stroke-width="2"/>
+<text x="1100.0" y="1580.0" font-size="15.5" fill="#ffffff" font-weight="700" text-anchor="middle" letter-spacing="1">LLM · ≤ 3 ROUNDS</text>
+<text x="1100.0" y="1634.0" font-size="28" fill="#191919" font-weight="700" text-anchor="middle" >Repair</text>
+<text x="1100.0" y="1676.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >per open slot: assertions</text>
+<text x="1100.0" y="1703.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >of the anchor’s passage and</text>
+<text x="1100.0" y="1730.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >by cosine; ≤ 2 join <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">S</tspan>(<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">q</tspan>)</text>
+<line x1="1239.0" y1="1672.0" x2="1260.0" y2="1672.0" stroke="#5f5f5f" stroke-width="3" stroke-linecap="round" marker-end="url(#ah5f5f5f)"/>
+<rect x="1264.0" y="1574.0" width="272.0" height="196.0" rx="18" fill="#e8f1fc" stroke="none" stroke-width="2"/>
+<rect x="1323.4" y="1559.0" width="153.2" height="30.0" rx="15" fill="#257de0" stroke="none" stroke-width="2"/>
+<text x="1400.0" y="1580.0" font-size="15.5" fill="#ffffff" font-weight="700" text-anchor="middle" letter-spacing="1">LLM · 1 CALL</text>
+<text x="1400.0" y="1634.0" font-size="28" fill="#191919" font-weight="700" text-anchor="middle" >Pack</text>
+<text x="1400.0" y="1676.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >from Top-12 of <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">p</tspan>*, the</text>
+<text x="1400.0" y="1703.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >five passages that jointly</text>
+<text x="1400.0" y="1730.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >cover every slot</text>
+<path d="M1100.0 1774 C1100.0 1842 800.0 1842 800.0 1780" fill="none" stroke="#257de0" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ah257de0)"/>
+<text x="950.0" y="1866.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="middle" >re-seed and re-propagate with the enlarged <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">S</tspan>(<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">q</tspan>)</text>
+<text x="64.0" y="1824.0" font-size="20" fill="#191919" font-weight="700" text-anchor="start" >Worked example:</text>
+<text x="64.0" y="1852.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start" >one slot, |<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">S</tspan>(<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">q</tspan>)| = 1,</text>
+<text x="64.0" y="1879.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start" >no open slot: repair not called.</text>
+<line x1="64" y1="1920" x2="1536" y2="1920" stroke="#d9d9d9" stroke-width="2"/>
+<circle cx="90" cy="1972" r="26" fill="#0e2238"/>
+<text x="90.0" y="1983.0" font-size="30" fill="#ffffff" font-weight="700" text-anchor="middle" >4</text>
+<text x="136.0" y="1986.0" font-size="40" fill="#191919" font-weight="700" text-anchor="start" >Seeding and a single propagation on the worked example</text>
+<circle cx="76" cy="2042" r="10" fill="#ffffff" stroke="#257de0" stroke-width="3"/>
+<text x="96.0" y="2049.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start" >entity</text>
+<rect x="184.0" y="2032.0" width="20.0" height="20.0" rx="5" fill="#257de0" stroke="none" stroke-width="2"/>
+<text x="214.0" y="2049.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start" >assertion</text>
+<g transform="translate(326.0,2029.0) scale(0.95)" fill="#ffffff" stroke="#5f5f5f" stroke-width="2.32" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.79"/></g>
+<text x="356.0" y="2049.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start" >passage</text>
+<line x1="464.0" y1="2042.0" x2="508.0" y2="2042.0" stroke="#257de0" stroke-width="3" stroke-linecap="round" marker-end="url(#ah257de0)"/>
+<text x="520.0" y="2049.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start" >role, provenance</text>
+<line x1="704.0" y1="2042.0" x2="748.0" y2="2042.0" stroke="#00b894" stroke-width="3" stroke-linecap="round" marker-end="url(#ah00b894)"/>
+<text x="760.0" y="2049.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start" >mention</text>
+<text x="243.0" y="2110.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="middle" >linked from <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">q</tspan>:  <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">v</tspan> = <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">w</tspan><tspan dy="5" font-size="68%">link</tspan><tspan dy="-5">​</tspan> = 0.5</text>
+<text x="810.0" y="2110.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="middle" >entities of <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">S</tspan>(<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">q</tspan>):  <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">v</tspan> = 1</text>
+<path d="M72 2130 v-9 H414 v9" fill="none" stroke="#d9d9d9" stroke-width="2.5"/>
+<path d="M544 2130 v-9 H1076 v9" fill="none" stroke="#d9d9d9" stroke-width="2.5"/>
+<path d="M640.0 2270.0 Q601.0 2335.0 562.0 2400.0" fill="none" stroke="#257de0" stroke-width="3.5" stroke-linecap="round" opacity="1.0" marker-end="url(#ah257de0)"/>
+<path d="M810.0 2270.0 Q731.0 2335.0 652.0 2400.0" fill="none" stroke="#257de0" stroke-width="3.5" stroke-linecap="round" opacity="1.0" marker-end="url(#ah257de0)"/>
+<path d="M980.0 2270.0 Q861.0 2335.0 742.0 2400.0" fill="none" stroke="#257de0" stroke-width="3.5" stroke-linecap="round" opacity="1.0" marker-end="url(#ah257de0)"/>
+<path d="M752.0 2516.0 Q774.0 2600.0 876.0 2684.0" fill="none" stroke="#257de0" stroke-width="6" stroke-linecap="round" opacity="1.0" marker-end="url(#ah257de0)"/>
+<path d="M640.0 2270.0 Q970.5 2468.0 901.0 2666.0" fill="none" stroke="#00b894" stroke-width="3.5" stroke-linecap="round" opacity="1.0" marker-end="url(#ah00b894)"/>
+<path d="M810.0 2270.0 Q960.0 2468.0 918.0 2666.0" fill="none" stroke="#00b894" stroke-width="3.5" stroke-linecap="round" opacity="1.0" marker-end="url(#ah00b894)"/>
+<path d="M980.0 2270.0 Q987.5 2468.0 935.0 2666.0" fill="none" stroke="#00b894" stroke-width="3.5" stroke-linecap="round" opacity="1.0" marker-end="url(#ah00b894)"/>
+<line x1="150.0" y1="2264.0" x2="150.0" y2="2664.0" stroke="#5f5f5f" stroke-width="3" stroke-linecap="round" marker-end="url(#ah5f5f5f)" stroke-dasharray="8 7"/>
+<text x="166.0" y="2326.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start" >own passage</text>
+<circle cx="150" cy="2240" r="18" fill="#ffffff" stroke="#257de0" stroke-width="4"/>
+<text x="150.0" y="2200.0" font-size="21" fill="#191919" font-weight="700" text-anchor="middle" >Ann O’Leary</text>
+<circle cx="336" cy="2240" r="18" fill="#ffffff" stroke="#257de0" stroke-width="4"/>
+<text x="336.0" y="2200.0" font-size="21" fill="#191919" font-weight="700" text-anchor="middle" >Barack Obama</text>
+<circle cx="640" cy="2240" r="26" fill="#257de0" stroke="#257de0" stroke-width="4"/>
+<text x="640.0" y="2176.0" font-size="21" fill="#191919" font-weight="700" text-anchor="middle" >Hillary Rodham</text>
+<text x="640.0" y="2200.0" font-size="21" fill="#191919" font-weight="700" text-anchor="middle" >Clinton</text>
+<circle cx="810" cy="2240" r="26" fill="#257de0" stroke="#257de0" stroke-width="4"/>
+<text x="810.0" y="2176.0" font-size="21" fill="#191919" font-weight="700" text-anchor="middle" >U.S. Secretary</text>
+<text x="810.0" y="2200.0" font-size="21" fill="#191919" font-weight="700" text-anchor="middle" >of State</text>
+<circle cx="980" cy="2240" r="26" fill="#257de0" stroke="#257de0" stroke-width="4"/>
+<text x="980.0" y="2176.0" font-size="21" fill="#191919" font-weight="700" text-anchor="middle" >Obama</text>
+<text x="980.0" y="2200.0" font-size="21" fill="#191919" font-weight="700" text-anchor="middle" >administration</text>
+<path d="M300.0 2504.0 Q273.0 2598.0 186.0 2692.0" fill="none" stroke="#a8a8a8" stroke-width="2.5" stroke-linecap="round" opacity="1.0"/>
+<rect x="196.0" y="2414.0" width="240.0" height="88.0" rx="14" fill="#f4f4f2" stroke="none" stroke-width="2"/>
+<text x="316.0" y="2450.0" font-size="19.5" fill="#5f5f5f" font-weight="400" text-anchor="middle" >“Ann M. O’Leary worked</text>
+<text x="316.0" y="2477.0" font-size="19.5" fill="#5f5f5f" font-weight="400" text-anchor="middle" >for Hillary Clinton …”</text>
+<text x="316.0" y="2400.0" font-size="19" fill="#5f5f5f" font-weight="400" text-anchor="middle" >in <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">C</tspan>(<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">q</tspan>), not selected</text>
+<rect x="452.0" y="2402.0" width="348.0" height="112.0" rx="14" fill="#e8f1fc" stroke="#257de0" stroke-width="3"/>
+<text x="626.0" y="2439.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >“Hillary Rodham Clinton became</text>
+<text x="626.0" y="2466.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >United States Secretary of State</text>
+<text x="626.0" y="2493.0" font-size="19.5" fill="#191919" font-weight="400" text-anchor="middle" >for the Obama …”</text>
+<text x="452.0" y="2544.0" font-size="19" fill="#5f5f5f" font-weight="400" text-anchor="start" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">a</tspan> ∈ <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">S</tspan>(<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">q</tspan>); not seeded itself</text>
+<circle cx="150" cy="2708" r="36" fill="#ffffff" stroke="#5f5f5f" stroke-width="4"/>
+<g transform="translate(135.0,2689.0) scale(1.35)" fill="#ffffff" stroke="#5f5f5f" stroke-width="1.63" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.26"/></g>
+<text x="204.0" y="2717.0" font-size="24" fill="#191919" font-weight="700" text-anchor="start" >Ann O’Leary</text>
+<circle cx="912" cy="2708" r="40" fill="#ffffff" stroke="#257de0" stroke-width="5"/>
+<g transform="translate(896.0,2687.0) scale(1.5)" fill="#ffffff" stroke="#257de0" stroke-width="1.47" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.13"/></g>
+<text x="972.0" y="2704.0" font-size="24" fill="#191919" font-weight="700" text-anchor="start" >United States Senate career</text>
+<text x="972.0" y="2734.0" font-size="24" fill="#191919" font-weight="700" text-anchor="start" >of Hillary Clinton</text>
+<text x="64.0" y="2800.0" font-size="21" fill="#191919" font-weight="700" text-anchor="start" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">p</tspan>*(<tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">c</tspan>) of the bridge passage, by term</text>
+<rect x="64.0" y="2816.0" width="397.0" height="24.0" rx="4" fill="#00b894" stroke="none" stroke-width="2"/>
+<text x="64.0" y="2870.0" font-size="23" fill="#191919" font-weight="700" text-anchor="start" >57%</text>
+<text x="122.0" y="2870.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start" >mentions</text>
+<rect x="463.0" y="2816.0" width="271.0" height="24.0" rx="4" fill="#257de0" stroke="none" stroke-width="2"/>
+<text x="463.0" y="2870.0" font-size="23" fill="#191919" font-weight="700" text-anchor="start" >39%</text>
+<text x="521.0" y="2870.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="start" >assertions</text>
+<rect x="736.0" y="2816.0" width="26.0" height="24.0" rx="4" fill="#a8a8a8" stroke="none" stroke-width="2"/>
+<text x="764.0" y="2800.0" font-size="20" fill="#5f5f5f" font-weight="400" text-anchor="end" >4% own seed</text>
+<text x="1128.0" y="2058.0" font-size="16" fill="#5f5f5f" font-weight="700" text-anchor="start" letter-spacing="1.4">ASSERTRAG, FINAL RANKING</text>
+<text x="1536.0" y="2058.0" font-size="16" fill="#5f5f5f" font-weight="700" text-anchor="end" letter-spacing="1.4">TOP 5</text>
+<rect x="1128.0" y="2074.0" width="408.0" height="306.0" rx="16" fill="#e8f1fc" stroke="none" stroke-width="2"/>
+<text x="1164.0" y="2131.0" font-size="23" fill="#191919" font-weight="700" text-anchor="middle" >1</text>
+<polygon points="1204.0,2112.0 1206.7,2119.3 1214.5,2119.6 1208.4,2124.4 1210.5,2131.9 1204.0,2127.6 1197.5,2131.9 1199.6,2124.4 1193.5,2119.6 1201.3,2119.3" fill="#191919"/>
+<g transform="translate(1228.0,2107.0) scale(1.12)" fill="#ffffff" stroke="#257de0" stroke-width="1.96" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.52"/></g>
+<text x="1268.0" y="2118.0" font-size="23" fill="#191919" font-weight="700" text-anchor="start" >U.S. Senate career</text>
+<text x="1268.0" y="2145.0" font-size="23" fill="#191919" font-weight="700" text-anchor="start" >of Hillary Clinton</text>
+<text x="1164.0" y="2196.0" font-size="23" fill="#191919" font-weight="700" text-anchor="middle" >2</text>
+<polygon points="1204.0,2177.0 1206.7,2184.3 1214.5,2184.6 1208.4,2189.4 1210.5,2196.9 1204.0,2192.6 1197.5,2196.9 1199.6,2189.4 1193.5,2184.6 1201.3,2184.3" fill="#191919"/>
+<g transform="translate(1228.0,2172.0) scale(1.12)" fill="#ffffff" stroke="#257de0" stroke-width="1.96" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.52"/></g>
+<text x="1268.0" y="2196.0" font-size="23" fill="#191919" font-weight="700" text-anchor="start" >Ann O’Leary</text>
+<text x="1164.0" y="2248.0" font-size="23" fill="#191919" font-weight="700" text-anchor="middle" >3</text>
+<g transform="translate(1228.0,2224.0) scale(1.12)" fill="none" stroke="#a8a8a8" stroke-width="1.96" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.52"/></g>
+<text x="1268.0" y="2248.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start" >Thomas E. Donilon</text>
+<text x="1164.0" y="2300.0" font-size="23" fill="#191919" font-weight="700" text-anchor="middle" >4</text>
+<g transform="translate(1228.0,2276.0) scale(1.12)" fill="none" stroke="#a8a8a8" stroke-width="1.96" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.52"/></g>
+<text x="1268.0" y="2300.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start" >Alan Schechter</text>
+<text x="1164.0" y="2352.0" font-size="23" fill="#191919" font-weight="700" text-anchor="middle" >5</text>
+<g transform="translate(1228.0,2328.0) scale(1.12)" fill="none" stroke="#a8a8a8" stroke-width="1.96" stroke-linejoin="round"><path d="M1 1h13l7 7v19H1z"/><path d="M14 1v7h7" fill="none"/><path d="M5 14h12M5 19h12" stroke-width="1.52"/></g>
+<text x="1268.0" y="2352.0" font-size="23" fill="#5f5f5f" font-weight="400" text-anchor="start" >Lawfare (blog)</text>
+<rect x="1182.0" y="2414.0" width="300.0" height="84.0" rx="42" fill="#0e2238" stroke="none" stroke-width="2"/>
+<text x="1332.0" y="2471.0" font-size="40" fill="#ffffff" font-weight="700" text-anchor="middle" >rank 9  →  1</text>
+<text x="1332.0" y="2546.0" font-size="25" fill="#191919" font-weight="700" text-anchor="middle" >Both gold passages</text>
+<text x="1332.0" y="2580.0" font-size="25" fill="#191919" font-weight="700" text-anchor="middle" >in the top five:</text>
+<text x="1332.0" y="2614.0" font-size="25" fill="#191919" font-weight="700" text-anchor="middle" >FC@5 = 1.</text>
+<rect x="64.0" y="2932.0" width="1472.0" height="236.0" rx="18" fill="#f4f4f2" stroke="none" stroke-width="2"/>
+<text x="96.0" y="2978.0" font-size="22" fill="#191919" font-weight="400" text-anchor="start" ><tspan font-weight="700">Proposition 1 (closed form).</tspan>  The search graph is a three-layer DAG, so the fixed point of the propagation has three terms,</text>
+<text x="96.0" y="3008.0" font-size="22" fill="#191919" font-weight="400" text-anchor="start" >all at distance two at most from a seed. Assertions are never seeded: the plan enters through the entities of the selected assertions.</text>
+<text x="360.0" y="3078.0" font-size="32" fill="#191919" font-weight="400" text-anchor="end" font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">p*(c)  =  β [</text>
+<text x="430.0" y="3078.0" font-size="32" fill="#191919" font-weight="400" text-anchor="middle" font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">v(c)</text>
+<text x="506.0" y="3078.0" font-size="32" fill="#191919" font-weight="400" text-anchor="middle" font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">+</text>
+<text x="680.0" y="3078.0" font-size="32" fill="#191919" font-weight="400" text-anchor="middle" font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">λ  Σ<tspan dy="10" font-size="68%">ε : c ∈ N(ε)</tspan><tspan dy="-10">​</tspan>  v(ε) / Z<tspan dy="8" font-size="68%">ε</tspan><tspan dy="-8">​</tspan></text>
+<text x="866.0" y="3078.0" font-size="32" fill="#191919" font-weight="400" text-anchor="middle" font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">+</text>
+<text x="1130.0" y="3078.0" font-size="32" fill="#191919" font-weight="400" text-anchor="middle" font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">λ<tspan dy="-12" font-size="68%">2</tspan><tspan dy="12">​</tspan>  Σ<tspan dy="10" font-size="68%">ε</tspan><tspan dy="-10">​</tspan> Σ<tspan dy="10" font-size="68%">a ∋ ε,  c(a) = c</tspan><tspan dy="-10">​</tspan>  v(ε) μ<tspan dy="8" font-size="68%">a</tspan><tspan dy="-8">​</tspan> / Z<tspan dy="8" font-size="68%">ε</tspan><tspan dy="-8">​</tspan></text>
+<text x="1392.0" y="3078.0" font-size="32" fill="#191919" font-weight="400" text-anchor="start" font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">]</text>
+<rect x="387.0" y="3100.0" width="86.0" height="6.0" rx="3" fill="#a8a8a8" stroke="none" stroke-width="2"/>
+<text x="430.0" y="3134.0" font-size="19" fill="#5f5f5f" font-weight="400" text-anchor="middle" >own seed · 4%</text>
+<rect x="530.0" y="3100.0" width="300.0" height="6.0" rx="3" fill="#00b894" stroke="none" stroke-width="2"/>
+<text x="680.0" y="3134.0" font-size="19" fill="#5f5f5f" font-weight="400" text-anchor="middle" >mentions of seeded entities · 57%</text>
+<rect x="910.0" y="3100.0" width="440.0" height="6.0" rx="3" fill="#257de0" stroke="none" stroke-width="2"/>
+<text x="1130.0" y="3134.0" font-size="19" fill="#5f5f5f" font-weight="400" text-anchor="middle" >assertions of seeded entities · 39%</text>
+<line x1="64" y1="3212" x2="1536" y2="3212" stroke="#d9d9d9" stroke-width="2"/>
+<circle cx="90" cy="3264" r="26" fill="#0e2238"/>
+<text x="90.0" y="3275.0" font-size="30" fill="#ffffff" font-weight="700" text-anchor="middle" >5</text>
+<text x="136.0" y="3278.0" font-size="40" fill="#191919" font-weight="700" text-anchor="start" >Results: full-chain recall by dense rank of the hardest gold passage</text>
+<text x="64.0" y="3342.0" font-size="22" fill="#191919" font-weight="400" text-anchor="start" >FC@5 (%) by stratum of <tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic" font-size="112%">ρ</tspan><tspan dy="7" font-size="68%">max</tspan><tspan dy="-7">​</tspan>, test sets, same LLM and encoder for both systems (gpt-4o-mini, text-embedding-3-small).</text>
+<rect x="64.0" y="3368.0" width="22.0" height="22.0" rx="5" fill="#f47230" stroke="none" stroke-width="2"/>
+<text x="98.0" y="3386.0" font-size="21" fill="#191919" font-weight="400" text-anchor="start" >HippoRAG 2, official code, pool of forty facts</text>
+<rect x="584.0" y="3368.0" width="22.0" height="22.0" rx="5" fill="#257de0" stroke="none" stroke-width="2"/>
+<text x="618.0" y="3386.0" font-size="21" fill="#191919" font-weight="400" text-anchor="start" >AssertRAG</text>
+<line x1="784.0" y1="3379.0" x2="828.0" y2="3379.0" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="806" cy="3379" r="6" fill="#191919" stroke="#191919" stroke-width="0"/>
+<text x="842.0" y="3386.0" font-size="21" fill="#191919" font-weight="400" text-anchor="start" >paired difference, 95% bootstrap interval</text>
+<text x="282.5" y="3444.0" font-size="24" fill="#191919" font-weight="700" text-anchor="middle" >2WikiMultihopQA</text>
+<line x1="124.0" y1="3692.0" x2="441.0" y2="3692.0" stroke="#5f5f5f" stroke-width="2"/>
+<text x="112.0" y="3699.0" font-size="18" fill="#5f5f5f" font-weight="400" text-anchor="end" >0</text>
+<line x1="124.0" y1="3582.0" x2="441.0" y2="3582.0" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="112.0" y="3589.0" font-size="18" fill="#5f5f5f" font-weight="400" text-anchor="end" >50</text>
+<line x1="124.0" y1="3472.0" x2="441.0" y2="3472.0" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="112.0" y="3479.0" font-size="18" fill="#5f5f5f" font-weight="400" text-anchor="end" >100</text>
+<polyline points="168.4,3477.3 269.8,3519.7 371.3,3564.4" fill="none" stroke="#f47230" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="168.4" cy="3477.3" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="269.8" cy="3519.7" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="371.3" cy="3564.4" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<polyline points="168.4,3473.1 269.8,3482.3 371.3,3487.2" fill="none" stroke="#257de0" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="168.4" cy="3473.1" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="269.8" cy="3482.3" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="371.3" cy="3487.2" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="385.3" y="3494.2" font-size="20" fill="#191919" font-weight="700" text-anchor="start" >93.1</text>
+<text x="385.3" y="3571.4" font-size="20" fill="#191919" font-weight="700" text-anchor="start" >58.0</text>
+<text x="168.4" y="3722.0" font-size="20" fill="#191919" font-weight="400" text-anchor="middle" >≤ 5</text>
+<text x="168.4" y="3748.0" font-size="17" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">n</tspan> = 415</text>
+<text x="269.8" y="3722.0" font-size="20" fill="#191919" font-weight="400" text-anchor="middle" >6–20</text>
+<text x="269.8" y="3748.0" font-size="17" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">n</tspan> = 106</text>
+<text x="371.3" y="3722.0" font-size="20" fill="#191919" font-weight="400" text-anchor="middle" >> 20</text>
+<text x="371.3" y="3748.0" font-size="17" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">n</tspan> = 479</text>
+<line x1="124.0" y1="3920.7" x2="441.0" y2="3920.7" stroke="#5f5f5f" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="112.0" y="3927.7" font-size="18" fill="#5f5f5f" font-weight="400" text-anchor="end" >0</text>
+<line x1="124.0" y1="3862.3" x2="441.0" y2="3862.3" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="112.0" y="3869.3" font-size="18" fill="#5f5f5f" font-weight="400" text-anchor="end" >+25</text>
+<line x1="124.0" y1="3804.0" x2="441.0" y2="3804.0" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="112.0" y="3811.0" font-size="18" fill="#5f5f5f" font-weight="400" text-anchor="end" >+50</text>
+<line x1="168.4" y1="3920.2" x2="168.4" y2="3912.3" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="160.4" y1="3920.2" x2="176.4" y2="3920.2" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="160.4" y1="3912.3" x2="176.4" y2="3912.3" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="168.4" cy="3916.2" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="168.4" y="3900.3" font-size="19" fill="#191919" font-weight="700" text-anchor="middle" >+1.9</text>
+<line x1="269.8" y1="3898.7" x2="269.8" y2="3861.2" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="261.8" y1="3898.7" x2="277.8" y2="3898.7" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="261.8" y1="3861.2" x2="277.8" y2="3861.2" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="269.8" cy="3881.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="269.8" y="3849.2" font-size="19" fill="#191919" font-weight="700" text-anchor="middle" >+17.0</text>
+<line x1="371.3" y1="3850.4" x2="371.3" y2="3827.1" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="363.3" y1="3850.4" x2="379.3" y2="3850.4" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="363.3" y1="3827.1" x2="379.3" y2="3827.1" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="371.3" cy="3838.8" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="371.3" y="3815.1" font-size="19" fill="#191919" font-weight="700" text-anchor="middle" >+35.1</text>
+<text x="647.5" y="3444.0" font-size="24" fill="#191919" font-weight="700" text-anchor="middle" >HotpotQA</text>
+<line x1="489.0" y1="3692.0" x2="806.0" y2="3692.0" stroke="#5f5f5f" stroke-width="2"/>
+<line x1="489.0" y1="3582.0" x2="806.0" y2="3582.0" stroke="#d9d9d9" stroke-width="1.5"/>
+<line x1="489.0" y1="3472.0" x2="806.0" y2="3472.0" stroke="#d9d9d9" stroke-width="1.5"/>
+<polyline points="533.4,3478.2 634.8,3536.9 736.3,3582.0" fill="none" stroke="#f47230" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="533.4" cy="3478.2" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="634.8" cy="3536.9" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="736.3" cy="3582.0" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<polyline points="533.4,3479.0 634.8,3507.2 736.3,3538.0" fill="none" stroke="#257de0" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="533.4" cy="3479.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="634.8" cy="3507.2" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="736.3" cy="3538.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="750.3" y="3545.0" font-size="20" fill="#191919" font-weight="700" text-anchor="start" >70.0</text>
+<text x="750.3" y="3589.0" font-size="20" fill="#191919" font-weight="700" text-anchor="start" >50.0</text>
+<text x="533.4" y="3722.0" font-size="20" fill="#191919" font-weight="400" text-anchor="middle" >≤ 5</text>
+<text x="533.4" y="3748.0" font-size="17" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">n</tspan> = 650</text>
+<text x="634.8" y="3722.0" font-size="20" fill="#191919" font-weight="400" text-anchor="middle" >6–20</text>
+<text x="634.8" y="3748.0" font-size="17" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">n</tspan> = 200</text>
+<text x="736.3" y="3722.0" font-size="20" fill="#191919" font-weight="400" text-anchor="middle" >> 20</text>
+<text x="736.3" y="3748.0" font-size="17" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">n</tspan> = 150</text>
+<line x1="489.0" y1="3920.7" x2="806.0" y2="3920.7" stroke="#5f5f5f" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="489.0" y1="3862.3" x2="806.0" y2="3862.3" stroke="#d9d9d9" stroke-width="1.5"/>
+<line x1="489.0" y1="3804.0" x2="806.0" y2="3804.0" stroke="#d9d9d9" stroke-width="1.5"/>
+<line x1="533.4" y1="3926.0" x2="533.4" y2="3917.9" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="525.4" y1="3926.0" x2="541.4" y2="3926.0" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="525.4" y1="3917.9" x2="541.4" y2="3917.9" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="533.4" cy="3921.8" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="533.4" y="3905.9" font-size="19" fill="#191919" font-weight="700" text-anchor="middle" >−0.5</text>
+<line x1="634.8" y1="3904.3" x2="634.8" y2="3874.0" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="626.8" y1="3904.3" x2="642.8" y2="3904.3" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="626.8" y1="3874.0" x2="642.8" y2="3874.0" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="634.8" cy="3889.2" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="634.8" y="3862.0" font-size="19" fill="#191919" font-weight="700" text-anchor="middle" >+13.5</text>
+<line x1="736.3" y1="3892.7" x2="736.3" y2="3855.3" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="728.3" y1="3892.7" x2="744.3" y2="3892.7" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="728.3" y1="3855.3" x2="744.3" y2="3855.3" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="736.3" cy="3874.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="736.3" y="3843.3" font-size="19" fill="#191919" font-weight="700" text-anchor="middle" >+20.0</text>
+<text x="1012.5" y="3444.0" font-size="24" fill="#191919" font-weight="700" text-anchor="middle" >MuSiQue</text>
+<line x1="854.0" y1="3692.0" x2="1171.0" y2="3692.0" stroke="#5f5f5f" stroke-width="2"/>
+<line x1="854.0" y1="3582.0" x2="1171.0" y2="3582.0" stroke="#d9d9d9" stroke-width="1.5"/>
+<line x1="854.0" y1="3472.0" x2="1171.0" y2="3472.0" stroke="#d9d9d9" stroke-width="1.5"/>
+<polyline points="898.4,3499.7 999.8,3607.5 1101.3,3658.6" fill="none" stroke="#f47230" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="898.4" cy="3499.7" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="999.8" cy="3607.5" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1101.3" cy="3658.6" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<polyline points="898.4,3508.1 999.8,3586.6 1101.3,3628.4" fill="none" stroke="#257de0" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="898.4" cy="3508.1" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="999.8" cy="3586.6" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1101.3" cy="3628.4" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="1115.3" y="3635.4" font-size="20" fill="#191919" font-weight="700" text-anchor="start" >28.9</text>
+<text x="1115.3" y="3665.6" font-size="20" fill="#191919" font-weight="700" text-anchor="start" >15.2</text>
+<text x="898.4" y="3722.0" font-size="20" fill="#191919" font-weight="400" text-anchor="middle" >≤ 5</text>
+<text x="898.4" y="3748.0" font-size="17" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">n</tspan> = 214</text>
+<text x="999.8" y="3722.0" font-size="20" fill="#191919" font-weight="400" text-anchor="middle" >6–20</text>
+<text x="999.8" y="3748.0" font-size="17" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">n</tspan> = 219</text>
+<text x="1101.3" y="3722.0" font-size="20" fill="#191919" font-weight="400" text-anchor="middle" >> 20</text>
+<text x="1101.3" y="3748.0" font-size="17" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">n</tspan> = 567</text>
+<line x1="854.0" y1="3920.7" x2="1171.0" y2="3920.7" stroke="#5f5f5f" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="854.0" y1="3862.3" x2="1171.0" y2="3862.3" stroke="#d9d9d9" stroke-width="1.5"/>
+<line x1="854.0" y1="3804.0" x2="1171.0" y2="3804.0" stroke="#d9d9d9" stroke-width="1.5"/>
+<line x1="898.4" y1="3941.4" x2="898.4" y2="3917.4" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="890.4" y1="3941.4" x2="906.4" y2="3941.4" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="890.4" y1="3917.4" x2="906.4" y2="3917.4" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="898.4" cy="3929.3" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="898.4" y="3905.4" font-size="19" fill="#191919" font-weight="700" text-anchor="middle" >−3.7</text>
+<line x1="999.8" y1="3916.5" x2="999.8" y2="3880.1" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="991.8" y1="3916.5" x2="1007.8" y2="3916.5" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="991.8" y1="3880.1" x2="1007.8" y2="3880.1" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="999.8" cy="3898.3" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="999.8" y="3868.1" font-size="19" fill="#191919" font-weight="700" text-anchor="middle" >+9.6</text>
+<line x1="1101.3" y1="3896.4" x2="1101.3" y2="3881.2" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="1093.3" y1="3896.4" x2="1109.3" y2="3896.4" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="1093.3" y1="3881.2" x2="1109.3" y2="3881.2" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1101.3" cy="3888.5" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="1101.3" y="3869.2" font-size="19" fill="#191919" font-weight="700" text-anchor="middle" >+13.8</text>
+<text x="1377.5" y="3444.0" font-size="24" fill="#191919" font-weight="700" text-anchor="middle" >HoVer</text>
+<line x1="1219.0" y1="3692.0" x2="1536.0" y2="3692.0" stroke="#5f5f5f" stroke-width="2"/>
+<line x1="1219.0" y1="3582.0" x2="1536.0" y2="3582.0" stroke="#d9d9d9" stroke-width="1.5"/>
+<line x1="1219.0" y1="3472.0" x2="1536.0" y2="3472.0" stroke="#d9d9d9" stroke-width="1.5"/>
+<polyline points="1263.4,3490.0 1364.8,3561.3 1466.3,3635.9" fill="none" stroke="#f47230" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1263.4" cy="3490.0" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1364.8" cy="3561.3" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1466.3" cy="3635.9" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<polyline points="1263.4,3496.2 1364.8,3517.8 1466.3,3549.0" fill="none" stroke="#257de0" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1263.4" cy="3496.2" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1364.8" cy="3517.8" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1466.3" cy="3549.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="1480.3" y="3556.0" font-size="20" fill="#191919" font-weight="700" text-anchor="start" >65.0</text>
+<text x="1480.3" y="3642.9" font-size="20" fill="#191919" font-weight="700" text-anchor="start" >25.5</text>
+<text x="1263.4" y="3722.0" font-size="20" fill="#191919" font-weight="400" text-anchor="middle" >≤ 5</text>
+<text x="1263.4" y="3748.0" font-size="17" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">n</tspan> = 182</text>
+<text x="1364.8" y="3722.0" font-size="20" fill="#191919" font-weight="400" text-anchor="middle" >6–20</text>
+<text x="1364.8" y="3748.0" font-size="17" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">n</tspan> = 207</text>
+<text x="1466.3" y="3722.0" font-size="20" fill="#191919" font-weight="400" text-anchor="middle" >> 20</text>
+<text x="1466.3" y="3748.0" font-size="17" fill="#5f5f5f" font-weight="400" text-anchor="middle" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif" font-style="italic">n</tspan> = 411</text>
+<line x1="1219.0" y1="3920.7" x2="1536.0" y2="3920.7" stroke="#5f5f5f" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="1219.0" y1="3862.3" x2="1536.0" y2="3862.3" stroke="#d9d9d9" stroke-width="1.5"/>
+<line x1="1219.0" y1="3804.0" x2="1536.0" y2="3804.0" stroke="#d9d9d9" stroke-width="1.5"/>
+<line x1="1263.4" y1="3939.8" x2="1263.4" y2="3914.4" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="1255.4" y1="3939.8" x2="1271.4" y2="3939.8" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="1255.4" y1="3914.4" x2="1271.4" y2="3914.4" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1263.4" cy="3927.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="1263.4" y="3902.4" font-size="19" fill="#191919" font-weight="700" text-anchor="middle" >−2.7</text>
+<line x1="1364.8" y1="3891.3" x2="1364.8" y2="3857.4" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="1356.8" y1="3891.3" x2="1372.8" y2="3891.3" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="1356.8" y1="3857.4" x2="1372.8" y2="3857.4" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1364.8" cy="3874.5" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="1364.8" y="3845.4" font-size="19" fill="#191919" font-weight="700" text-anchor="middle" >+19.8</text>
+<line x1="1466.3" y1="3841.1" x2="1466.3" y2="3816.1" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="1458.3" y1="3841.1" x2="1474.3" y2="3841.1" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<line x1="1458.3" y1="3816.1" x2="1474.3" y2="3816.1" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1466.3" cy="3828.7" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="1466.3" y="3804.1" font-size="19" fill="#191919" font-weight="700" text-anchor="middle" >+39.4</text>
+<text x="64.0" y="3448.0" font-size="15" fill="#5f5f5f" font-weight="700" text-anchor="start" letter-spacing="1.4">FC@5 (%)</text>
+<text x="64.0" y="3780.0" font-size="15" fill="#5f5f5f" font-weight="700" text-anchor="start" letter-spacing="1.4">Δ FC@5</text>
+<text x="64.0" y="4004.0" font-size="21" fill="#5f5f5f" font-weight="400" text-anchor="start" >Strata: every gold passage in the dense top five (≤ 5); the hardest one at ranks 6–20; beyond rank 20 (> 20). The margin grows with that rank.</text>
+</svg>
