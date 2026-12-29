@@ -1,4 +1,4 @@
-# AssertRAG: code, log of runs and supplementary archive
+# AssertRAG: code and log of runs
 
 Anonymized repository for the paper *AssertRAG: Seeding the Bridge for Full-Chain Multi-Hop Retrieval*.
 
@@ -9,13 +9,18 @@ Anonymized repository for the paper *AssertRAG: Seeding the Bridge for Full-Chai
 | `src/assertrag/` | The system and its evaluation harness. |
 | `experiments/` | The scripts of the experiments, in three folders: `baselines/`, `attribution/` and `checks/`. |
 | `RUNS.md` | The log of runs: for each family of runs, the command and the run behind each ranking file of the archive. |
-| `supplementary_archive/` | The supplementary archive submitted with the paper, unchanged: prompts, question identifiers with gold passages, the per-question rankings of every system and setting (212 files), `MANIFEST.csv` (file to tables) and the scripts that recompute the tables. Its own `README.md` describes it. |
 | `AssertRAG_supplementary_material.pdf` | The supplementary document of the paper. |
 | `docs/visual_abstract.svg` | The overview shown above: problem, method and result on a real question. |
 
+The supplementary archive is not stored in this repository. It is the file submitted with the paper as supplementary
+data: prompts, question identifiers with gold passages, the per-question rankings of every system and setting (212
+files), `MANIFEST.csv` (file to tables) and the scripts that recompute the tables. Its own `README.md` describes it.
+
 ## Recomputing the tables without API access
 
-Only the Python standard library is needed (`encoder_shift.py` also needs numpy).
+Unpack the supplementary archive at the root of this repository under the name `supplementary_archive/`; `RUNS.md`
+and the scripts refer to it by that path. Only the Python standard library is needed (`encoder_shift.py` also needs
+numpy).
 
 ```bash
 cd supplementary_archive
@@ -97,4 +102,4 @@ with `WIKI2_EMB=nvembed`. The command of every other run is in `RUNS.md`.
 - Indexes, embeddings and LLM caches are not included (several gigabytes); they are rebuilt by the commands above.
 - The code covers the system, the baselines and the experiments behind the main results. The scripts that measured
   latency and indexing cost, and the exploratory extensions on long chains, are not included; their rankings and call
-  logs are in the archive (`rankings/exploratory/`, `llm_calls/`).
+  logs are in the supplementary archive (`rankings/exploratory/`, `llm_calls/`).
